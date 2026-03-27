@@ -1,0 +1,84 @@
+
+
+
+
+:root {
+    --dutch-orange: #FF4F00; /* O tom oficial da Holanda */
+}
+
+body { font-family: 'Poppins', sans-serif; }
+
+.text-orange { color: var(--dutch-orange); }
+
+.btn-orange {
+    background-color: var(--dutch-orange);
+    color: white;
+    border: none;
+    transition: 0.3s ease; /* Requisito: Transições */
+}
+
+.btn-orange:hover {
+    background-color: #e64600;
+    color: white;
+    transform: translateY(-2px); /* Pequena animação */
+}
+
+.feature-card:hover {
+    border-color: var(--dutch-orange) !important;
+    transition: 0.3s;
+}
+
+/* Animação suave para a imagem hero */
+.floating-animation {
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0px); }
+}
+
+.flashcard-wrapper {
+    perspective: 1000px;
+}
+
+.flashcard {
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    background: white;
+    border-radius: 20px !important;
+}
+
+.flashcard:hover {
+    transform: scale(1.02); /* Pequena animação de hover */
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+}
+
+.btn-orange {
+    background-color: #FF4F00;
+    color: white;
+    border-radius: 10px;
+}
+
+.bg-orange {
+    background-color: #FF4F00 !important;
+    color: white !important;
+}
+
+#main-card {
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+#main-card:active {
+    transform: scale(0.98); /* Efeito de clique */
+}
+
+
+/* Estilo para as imagens da tabela de vocabulário */
+#vocabTableBody img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
